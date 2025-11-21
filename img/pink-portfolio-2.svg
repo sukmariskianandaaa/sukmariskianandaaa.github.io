@@ -1,0 +1,26 @@
+<svg width="520" height="340" viewBox="0 0 520 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="p2-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe6f3" />
+      <stop offset="100%" stop-color="#ffd1e7" />
+    </linearGradient>
+    <linearGradient id="p2-line" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff8ab4" />
+      <stop offset="100%" stop-color="#f45593" />
+    </linearGradient>
+  </defs>
+  <rect width="520" height="340" rx="26" fill="url(#p2-bg)" />
+  <rect x="80" y="70" width="360" height="210" rx="20" fill="#fff9fc" stroke="#f3c6da" stroke-width="6" />
+  <g transform="translate(110, 110)">
+    <rect x="0" y="40" width="36" height="100" rx="10" fill="#ffd8ea" />
+    <rect x="60" y="10" width="36" height="130" rx="10" fill="#ff8ab4" />
+    <rect x="120" y="80" width="36" height="60" rx="10" fill="#ffc6dc" />
+    <rect x="180" y="54" width="36" height="86" rx="10" fill="#f45593" />
+    <rect x="240" y="24" width="36" height="116" rx="10" fill="#ffb7d6" />
+  </g>
+  <path d="M110 240 C170 190 210 230 250 205 C290 180 330 200 360 170 C390 140 430 150 430 150" stroke="url(#p2-line)" stroke-width="12" stroke-linecap="round" fill="none" />
+  <circle cx="110" cy="240" r="8" fill="#ff8ab4" />
+  <circle cx="250" cy="205" r="8" fill="#ffc6dc" />
+  <circle cx="360" cy="170" r="8" fill="#f45593" />
+  <circle cx="430" cy="150" r="8" fill="#ff8ab4" />
+</svg>

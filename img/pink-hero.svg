@@ -1,0 +1,44 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="hero-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe3f1" />
+      <stop offset="100%" stop-color="#ffd2ea" />
+    </linearGradient>
+    <linearGradient id="hero-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffd7e8" />
+      <stop offset="100%" stop-color="#fff7fc" />
+    </linearGradient>
+    <linearGradient id="hero-sun" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff8ab4" />
+      <stop offset="100%" stop-color="#ff5f9d" />
+    </linearGradient>
+    <linearGradient id="hero-mountain" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff9cc2" />
+      <stop offset="100%" stop-color="#f25390" />
+    </linearGradient>
+    <linearGradient id="hero-mountain-2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffc7de" />
+      <stop offset="100%" stop-color="#ff7fb1" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="720" fill="url(#hero-bg)" />
+  <rect width="1200" height="400" fill="url(#hero-sky)" />
+
+  <circle cx="930" cy="150" r="90" fill="url(#hero-sun)" opacity="0.9" />
+  <circle cx="980" cy="160" r="60" fill="#fff" opacity="0.24" />
+
+  <path d="M0 470 L220 330 L420 470 Z" fill="url(#hero-mountain)" opacity="0.88" />
+  <path d="M260 500 L510 280 L760 500 Z" fill="url(#hero-mountain-2)" opacity="0.95" />
+  <path d="M640 520 L880 340 L1180 520 Z" fill="url(#hero-mountain)" opacity="0.82" />
+  <path d="M0 560 C200 520 380 560 600 540 C820 520 1000 560 1200 530 L1200 720 L0 720 Z" fill="#fff7fb" />
+
+  <g opacity="0.25" stroke="#ff8ab4" stroke-width="10" stroke-linecap="round">
+    <path d="M200 200 C260 240 330 240 400 200" />
+    <path d="M240 240 C300 280 360 280 420 240" />
+    <path d="M760 190 C820 230 900 230 960 190" />
+  </g>
+
+  <circle cx="150" cy="160" r="46" fill="#ffd9eb" opacity="0.6" />
+  <circle cx="210" cy="110" r="24" fill="#ff8ab4" opacity="0.35" />
+</svg>

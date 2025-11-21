@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Portofolio Website</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" role="img" focusable="false">
+            <path
+              d="M6.5 7.5h11a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-11a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1Zm1.5 0V6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v1.5m-9 5.5h7"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </span>
+        <span class="logo-text">Sukma's Website</span>
+      </div>
+      <nav class="nav">
+        <a href="#home">Home</a>
+        <a href="#profile">About</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Message Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO / HOME -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Welcome To Website</h1>
+          <p class="hero-subtitle">
+            Ini adalah website latihan pertama untuk menampilkan company profile dan portofolio.
+          </p>
+          <a href="#profile" class="btn-primary">Learn More</a>
+        </div>
+        <div class="hero-banner">
+          <img
+            src="img/pink-hero.svg"
+            alt="Ilustrasi pegunungan abstrak bernuansa pink"
+            class="hero-image"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- WHAT I DO -->
+    <section id="services" class="section section-border">
+      <div class="container">
+        <h2 class="section-title">What I Do</h2>
+        <div class="hq-grid">
+          <div class="hq-item">
+            <div class="hq-circle">
+              <img src="img/pink-service-web.svg" alt="Ilustrasi pengembangan aplikasi web bernuansa pink" />
+            </div>
+            <p>Web App Development</p>
+          </div>
+          <div class="hq-item">
+            <div class="hq-circle">
+              <img src="img/pink-service-analytics.svg" alt="Visualisasi data dan grafik berlatar pink" />
+            </div>
+            <p>Dashboards & Analytics</p>
+          </div>
+          <div class="hq-item">
+            <div class="hq-circle">
+              <img src="img/pink-service-api.svg" alt="Diagram alur integrasi API bernuansa pink" />
+            </div>
+            <p>API & System Integration</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT / PROFILE -->
+    <section id="profile" class="section">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+
+        <div class="profile-banner">
+          <div class="profile-banner-photo">
+            <img
+              src="img/pink-about.svg"
+              alt="Ilustrasi siluet profesional dengan nuansa pink"
+            />
+          </div>
+          <div class="profile-banner-text">
+            <h3>About Me</h3>
+            <p>
+              Saya adalah software engineer dan product-minded developer yang fokus membangun solusi digital
+              end-to-end: mulai dari perancangan, pengembangan frontend/backend, hingga integrasi dan rilis.
+              Portofolio ini berisi proyek terpilih yang saya kerjakan untuk klien, startup, maupun inisiatif pribadi.
+            </p>
+          </div>
+        </div>
+
+        <div class="profile-columns">
+          <div class="profile-col">
+            <h3>Fokus Utama</h3>
+            <p>
+              Membangun produk yang usable, aman, dan skalabel dengan pendekatan iteratif serta komunikasi yang jelas
+              bersama stakeholder.
+            </p>
+          </div>
+          <div class="profile-col">
+            <h3>Keahlian</h3>
+            <p>
+              JavaScript/TypeScript, React, Next.js, Node.js, dan desain sistem API. Nyaman bekerja dengan CI/CD, testing,
+              dan kolaborasi lintas tim produk.
+            </p>
+          </div>
+          <div class="profile-col">
+            <h3>Nilai Kerja</h3>
+            <ul>
+              <li>Berorientasi hasil dengan user experience yang solid.</li>
+              <li>Transparan dalam progres dan risiko teknis.</li>
+              <li>Kode bersih, teruji, dan mudah dirawat.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO (DUMMY DATA) -->
+    <section id="portfolio" class="section section-border">
+      <div class="container">
+        <h2 class="section-title">Portfolio</h2>
+        <p class="section-intro">
+          Berikut adalah contoh proyek dummy. Silakan ganti konten ini sesuai kebutuhan Anda nanti.
+        </p>
+
+        <div class="portfolio-grid">
+          <article class="portfolio-card">
+            <div class="portfolio-thumb">
+              <img src="img/pink-portfolio-1.svg" alt="Mockup aplikasi telehealth bergaya pink" />
+            </div>
+            <h3>HaloPet Telehealth</h3>
+            <p>Platform konsultasi dokter hewan daring lengkap dengan rekam medis dan pembayaran terintegrasi.</p>
+            <span class="portfolio-tag">Web Application</span>
+          </article>
+
+          <article class="portfolio-card">
+            <div class="portfolio-thumb">
+              <img src="img/pink-portfolio-2.svg" alt="Visualisasi dashboard kendaraan listrik bernuansa pink" />
+            </div>
+            <h3>Voltra EV Dashboard</h3>
+            <p>Dashboard analitik untuk memantau performa armada kendaraan listrik secara real-time.</p>
+            <span class="portfolio-tag">Data Analytics</span>
+          </article>
+
+          <article class="portfolio-card">
+            <div class="portfolio-thumb">
+              <img src="img/pink-portfolio-3.svg" alt="Ilustrasi aplikasi restoran minimalis pink" />
+            </div>
+            <h3>Foodify Partner</h3>
+            <p>Aplikasi mobile untuk mitra restoran mengelola pesanan, stok, dan promo secara terpadu.</p>
+            <span class="portfolio-tag">Mobile App</span>
+          </article>
+
+          <article class="portfolio-card">
+            <div class="portfolio-thumb">
+              <img src="img/pink-portfolio-4.svg" alt="Ilustrasi resort tropis abstrak warna pink" />
+            </div>
+            <h3>Seaside Resorts</h3>
+            <p>Website hotel & resort dengan booking engine, kalender ketersediaan, dan integrasi payment gateway.</p>
+            <span class="portfolio-tag">Hospitality</span>
+          </article>
+
+          <article class="portfolio-card">
+            <div class="portfolio-thumb">
+              <img src="img/pink-portfolio-5.svg" alt="Visual LMS kolaboratif bergaya pink" />
+            </div>
+            <h3>Eduverse LMS</h3>
+            <p>Learning management system dengan modul kelas hybrid, penilaian otomatis, dan sertifikasi digital.</p>
+            <span class="portfolio-tag">E-Learning</span>
+          </article>
+
+          <article class="portfolio-card">
+            <div class="portfolio-thumb">
+              <img src="img/pink-portfolio-6.svg" alt="Ilustrasi flow pembayaran digital bernuansa pink" />
+            </div>
+            <h3>ArcadePay API Suite</h3>
+            <p>Integrasi API pembayaran multichannel dengan monitoring transaksi dan fraud detection dasar.</p>
+            <span class="portfolio-tag">System Integration</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- MESSAGE US -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Message Us</h2>
+        <div class="contact-grid">
+          <!-- FORM -->
+          <form id="messageForm" class="contact-form" novalidate>
+            <div class="form-row">
+              <label for="name">Nama</label>
+              <div class="form-field">
+                <input type="text" id="name" name="name" placeholder="Nama lengkap" />
+                <span class="error" id="error-name"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <label for="birthdate">Tanggal Lahir</label>
+              <div class="form-field">
+                <input type="date" id="birthdate" name="birthdate" />
+                <span class="error" id="error-birthdate"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <span>Jenis Kelamin</span>
+              <div class="form-field">
+                <label class="radio-inline">
+                  <input type="radio" name="gender" value="Laki-Laki" /> Laki-Laki
+                </label>
+                <label class="radio-inline">
+                  <input type="radio" name="gender" value="Perempuan" /> Perempuan
+                </label>
+                <span class="error" id="error-gender"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <label for="email">Email</label>
+              <div class="form-field">
+                <input type="email" id="email" name="email" placeholder="nama@contoh.com" />
+                <span class="error" id="error-email"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <label for="phone">No. Telepon</label>
+              <div class="form-field">
+                <input type="tel" id="phone" name="phone" placeholder="08xxxxxxxxxx" />
+                <span class="error" id="error-phone"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <label for="message">Pesan</label>
+              <div class="form-field">
+                <textarea id="message" name="message" rows="4" placeholder="Tuliskan pesan Anda"></textarea>
+                <span class="error" id="error-message"></span>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn-primary">Submit</button>
+            </div>
+          </form>
+
+          <!-- MAP -->
+          <aside class="contact-map">
+            <iframe
+              title="Lokasi Jayapura"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15946.582685345195!2d140.67099479818197!3d-2.5326418125137924!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x682d3a58fd4f2a0b%3A0xa2e4db8b5a793b7d!2sJayapura%2C%20Papua!5e0!3m2!1sen!2sid!4v1700000000001!5m2!1sen!2sid"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2025 Portofolio Website. All rights reserved.</span>
+      <span>Created By <b>Sukma Riski Ananda</b></span>
+    </div>
+  </footer>
+</body>
+</html>

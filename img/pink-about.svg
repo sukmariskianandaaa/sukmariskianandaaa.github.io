@@ -1,0 +1,20 @@
+<svg width="900" height="560" viewBox="0 0 900 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="about-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe5f3" />
+      <stop offset="100%" stop-color="#ffd2e8" />
+    </linearGradient>
+    <linearGradient id="about-blob" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff9cc2" />
+      <stop offset="100%" stop-color="#f45593" />
+    </linearGradient>
+  </defs>
+  <rect width="900" height="560" rx="48" fill="url(#about-bg)" />
+  <path d="M-30 360 C160 470 320 470 510 360 C700 250 870 260 960 370 L960 600 L-30 600 Z" fill="#fff9fc" />
+  <path d="M470 140 C430 130 360 130 330 190 C300 250 322 320 330 390 C336 450 410 500 470 480 C530 460 570 390 560 320 C550 250 640 170 570 150 C520 135 510 150 470 140 Z" fill="#ffd7eb" />
+  <path d="M420 130 C394 118 340 120 310 160 C280 200 280 270 320 290 C360 310 390 250 430 250 C470 250 500 310 540 290 C580 270 570 190 540 150 C510 110 450 142 420 130 Z" fill="url(#about-blob)" opacity="0.8" />
+  <rect x="540" y="90" width="180" height="24" rx="12" fill="#ff8ab4" opacity="0.8" />
+  <rect x="560" y="130" width="160" height="14" rx="7" fill="#ffc6dc" />
+  <rect x="560" y="160" width="120" height="14" rx="7" fill="#f45593" opacity="0.7" />
+  <rect x="560" y="190" width="140" height="14" rx="7" fill="#ffb3d4" />
+</svg>
